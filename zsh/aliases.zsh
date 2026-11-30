@@ -1,5 +1,6 @@
 alias gvm="$GOPATH/bin/g"; # g-install: do NOT edit, see https://github.com/stefanmaric/g
 
+alias ls="ls -1" 
 alias pn=pnpm
 alias love="/Applications/love.app/Contents/MacOS/love"
 alias gu="lazygit"

@@ -134,3 +134,5 @@ if [ -n "${ZSH_DEBUGRC+1}" ]; then
   zprof
 fi
 
+
+alias claude='claude --append-system-prompt-file ~/.claude/rules.md'
